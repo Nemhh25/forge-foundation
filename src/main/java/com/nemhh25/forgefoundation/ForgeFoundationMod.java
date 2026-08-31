@@ -1,5 +1,6 @@
 package com.nemhh25.forgefoundation;
 
+import com.nemhh25.forgefoundation.registry.ModBlocks;
 import com.nemhh25.forgefoundation.registry.ModItems;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
@@ -19,6 +20,7 @@ public class ForgeFoundationMod {
 
         // Register deferred registers
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         // Register setup method for modloading
         modEventBus.addListener(this::setup);
