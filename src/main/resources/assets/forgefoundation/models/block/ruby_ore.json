@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "forgefoundation:block/ruby_ore"
+  }
+}

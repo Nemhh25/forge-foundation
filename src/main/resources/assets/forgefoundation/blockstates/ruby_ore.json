@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "forgefoundation:block/ruby_ore"
+    }
+  }
+}

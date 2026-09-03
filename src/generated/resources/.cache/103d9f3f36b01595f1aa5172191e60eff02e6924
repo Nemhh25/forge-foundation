@@ -1,0 +1,4 @@
+// 1.20.2	2026-09-03T15:46:26.540237	Registries
+19e9d0188451fa7eed770c56207e08c51d7db48f data/forgefoundation/forge/biome_modifier/add_ruby_ore.json
+09add66c445076e6300744278c8e7374a14e5c84 data/forgefoundation/worldgen/configured_feature/ruby_ore.json
+0a14de04629399b4df48af375381fe53ad8d1d8f data/forgefoundation/worldgen/placed_feature/ruby_ore.json
